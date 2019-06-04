@@ -29,7 +29,7 @@ Here we keep an updated description of branches are used for different teleopera
 
 * [human-dynamics-estimation: `origin/integration_based_teleoperation` branch](https://github.com/robotology/human-dynamics-estimation/tree/integration_based_teleoperation)
 
-* [wearables: `origin/ICub-device-impl` branch](https://github.com/robotology-playground/wearables/tree/feature/ICub-device-impl)
+* [wearables: `origin/ICub-device-impl` branch](https://github.com/robotology/wearables/tree/feature/ICub-device-impl)
 
 ## 4. xsense + Occulus + Virtualizer
 
@@ -41,4 +41,4 @@ Here we keep an updated description of branches are used for different teleopera
 
 * [human-dynamics-estimation: `origin/integration_based_teleoperation` branch](https://github.com/robotology/human-dynamics-estimation/tree/integration_based_teleoperation)
 
-* [wearables: `origin/ICub-device-impl` branch](https://github.com/robotology-playground/wearables/tree/feature/ICub-device-impl)
+* [wearables: `origin/ICub-device-impl` branch](https://github.com/robotology/wearables/tree/feature/ICub-device-impl)
