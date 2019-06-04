@@ -6,17 +6,17 @@ Here we keep an updated description of branches are used for different teleopera
 
 * [walking-teleoperation: `origin/master` branch](https://github.com/robotology/walking-teleoperation)
 
-* [walking-controller: `origin/devel` branch](https://github.com/robotology/walking-controllers/tree/devel_hand_retargeting)
+* [walking-controller: `origin/devel` branch](https://github.com/robotology/walking-controllers/tree/devel)
 
-* [unicycle-footstep-planner: `origin/master` branch](https://github.com/robotology/unicycle-footstep-planner/tree/devel)
+* [unicycle-footstep-planner: `origin/master` branch](https://github.com/robotology/unicycle-footstep-planner)
 
 ## 2. Occulus + Virtualizer
 
 * [walking-teleoperation: `origin/master` branch](https://github.com/robotology/walking-teleoperation)
 
-* [walking-controller: `origin/devel` branch](https://github.com/robotology/walking-controllers/tree/devel_hand_retargeting)
+* [walking-controller: `origin/devel` branch](https://github.com/robotology/walking-controllers/tree/devel)
 
-* [unicycle-footstep-planner:`origin/master` branch](https://github.com/robotology/unicycle-footstep-planner/tree/devel)
+* [unicycle-footstep-planner:`origin/master` branch](https://github.com/robotology/unicycle-footstep-planner)
 
 
 ## 3. xsense + Occulus
