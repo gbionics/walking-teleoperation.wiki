@@ -2,7 +2,7 @@ With the Teleoperation module, you can run 4 different types of experiments base
 
 **Important:** When start running the experiment, the initial shape or configuration of the teleoperation user (the user head!, who wears the Oculus VR headset), is considered as the inertial frame of the user world. The image rotation and in teleoperation scenarios, this frame is used for computations. Therefore, stay in a proper pose at the beginning.
 
-* Before running, follow the installation steps [here](), to ensure you are in the correct branch of this module and its dependencies.
+* Before running, follow the installation steps [here](https://github.com/robotology/walking-teleoperation/wiki/how-install-packages-for-teleoperation-scenarios%3F), to ensure you are in the correct branch of this module and its dependencies.
 
 * If you have installed correctly the module, you will see the following application files in the `yarpmanager-> Entities -> Applications`.
 
