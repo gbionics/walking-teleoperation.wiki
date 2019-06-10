@@ -6,6 +6,11 @@ With the Teleoperation module, you can run 4 different types of experiments base
 
 * If you have installed correctly the module, you will see the following application files in the `yarpmanager-> Entities -> Applications`.
 
+**Important:** Update the `scaling Factor` and install again the module if it was not updated. Scaling factor provides the ratio between the teleoperation user and robot arm length:
+$$
+ScalingFactor=\frac{robotArmLength}{humanArmLength}
+$$
+You should update it for both left arm and right arm. You can find them in [/app/robots/iCubGenova04/leftHandRetargetingParams.ini](https://github.com/robotology/walking-teleoperation/blob/60b449e6e8d5120a2a11ca2997521f46c51821c1/app/robots/iCubGenova04/leftHandRetargetingParams.ini#L3) and [/app/robots/iCubGenova04/rightHandRetargetingParams.ini](https://github.com/robotology/walking-teleoperation/blob/master/app/robots/iCubGenova04/rightHandRetargetingParams.ini#L3)
 # pre-steps
 
 * ensure the Oculus is calibrated: follow steps mentioned [here](https://support.oculus.com/200305533724698/).
