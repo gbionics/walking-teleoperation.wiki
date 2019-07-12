@@ -4,41 +4,41 @@ Here we keep an updated description of branches are used for different teleopera
 
 ## 1. Joypad + Occulus
 
-* [walking-teleoperation: `origin/master` branch](https://github.com/robotology/walking-teleoperation)
+* [walking-teleoperation: `origin master` branch](https://github.com/robotology/walking-teleoperation)
 
-* [walking-controller: `origin/devel` branch](https://github.com/robotology/walking-controllers/tree/devel)
+* [walking-controller: `origin devel` branch](https://github.com/robotology/walking-controllers/tree/devel)
 
-* [unicycle-footstep-planner: `origin/master` branch](https://github.com/robotology/unicycle-footstep-planner)
+* [unicycle-footstep-planner: `origin master` branch](https://github.com/robotology/unicycle-footstep-planner)
 
 ## 2. Occulus + Virtualizer
 
-* [walking-teleoperation: `origin/master` branch](https://github.com/robotology/walking-teleoperation)
+* [walking-teleoperation: `origin master` branch](https://github.com/robotology/walking-teleoperation)
 
-* [walking-controller: `origin/devel` branch](https://github.com/robotology/walking-controllers/tree/devel)
+* [walking-controller: `origin devel` branch](https://github.com/robotology/walking-controllers/tree/devel)
 
-* [unicycle-footstep-planner:`origin/master` branch](https://github.com/robotology/unicycle-footstep-planner)
+* [unicycle-footstep-planner:`origin master` branch](https://github.com/robotology/unicycle-footstep-planner)
 
 
 ## 3. xsense + Occulus
 
-* [walking-teleoperation: `origin/devel` branch](https://github.com/robotology/walking-teleoperation/tree/devel)
+* [walking-teleoperation: `origin devel` branch](https://github.com/robotology/walking-teleoperation/tree/devel)
 
-* [walking-controller: `origin/add_desired_joint_values` branch](https://github.com/robotology/walking-controllers/tree/feature/add_desired_joint_values)
+* [walking-controller: `origin feature/add_desired_joint_values` branch](https://github.com/robotology/walking-controllers/tree/feature/add_desired_joint_values)
 
-* [unicycle-footstep-planner: `origin/master` branch](https://github.com/robotology/unicycle-footstep-planner/tree/master)
+* [unicycle-footstep-planner: `origin master` branch](https://github.com/robotology/unicycle-footstep-planner/tree/master)
 
-* [human-dynamics-estimation: `origin/integration_based_teleoperation` branch](https://github.com/robotology/human-dynamics-estimation/tree/integration_based_teleoperation)
+* [human-dynamics-estimation: `origin integration_based_teleoperation` branch](https://github.com/robotology/human-dynamics-estimation/tree/integration_based_teleoperation)
 
-* [wearables: `origin/ICub-device-impl` branch](https://github.com/robotology/wearables/tree/feature/ICub-device-impl)
+* [wearables: `origin ICub-device-impl` branch](https://github.com/robotology/wearables/tree/feature/ICub-device-impl)
 
 ## 4. xsense + Occulus + Virtualizer
 
-* [walking-teleoperation: `origin/devel` branch](https://github.com/robotology/walking-teleoperation/tree/devel)
+* [walking-teleoperation: `origin devel` branch](https://github.com/robotology/walking-teleoperation/tree/devel)
 
-* [walking-controller: `origin/add_desired_joint_values` branch](https://github.com/robotology/walking-controllers/tree/feature/add_desired_joint_values)
+* [walking-controller: `origin feature/add_desired_joint_values` branch](https://github.com/robotology/walking-controllers/tree/feature/add_desired_joint_values)
 
-* [unicycle-footstep-planner: `origin/master` branch](https://github.com/robotology/unicycle-footstep-planner/tree/master)
+* [unicycle-footstep-planner: `origin master` branch](https://github.com/robotology/unicycle-footstep-planner/tree/master)
 
-* [human-dynamics-estimation: `origin/integration_based_teleoperation` branch](https://github.com/robotology/human-dynamics-estimation/tree/integration_based_teleoperation)
+* [human-dynamics-estimation: `origin integration_based_teleoperation` branch](https://github.com/robotology/human-dynamics-estimation/tree/integration_based_teleoperation)
 
-* [wearables: `origin/ICub-device-impl` branch](https://github.com/robotology/wearables/tree/feature/ICub-device-impl)
+* [wearables: `origin ICub-device-impl` branch](https://github.com/robotology/wearables/tree/feature/ICub-device-impl)
