@@ -4,6 +4,7 @@ You can perform teleoperation in 4 different modes:
 2. Oculus + Virtualizer
 3. xsense + Oculus
 4. xsense + Oculus + Virtualizer
+5. Yoga-Retargeting
 
 # Installation
 
