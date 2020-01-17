@@ -27,9 +27,9 @@ Here we keep an updated description of branches are used for different teleopera
 
 * unicycle-footstep-planner: [`origin master` branch](https://github.com/robotology/unicycle-footstep-planner/tree/master)
 
-* [human-dynamics-estimation: `origin integration_based_teleoperation` branch](https://github.com/robotology/human-dynamics-estimation/tree/integration_based_teleoperation)
+* human-dynamics-estimation: [`origin add-secondary-calibration` branch](https://github.com/robotology/human-dynamics-estimation/tree/add-secondary-calibration)
 
-* [wearables: `origin ICub-device-impl` branch](https://github.com/robotology/wearables/tree/feature/ICub-device-impl)
+* wearables: [`origin master` branch](https://github.com/robotology/wearables)
 
 ## 4. xsense + Oculus + Virtualizer
 
@@ -39,6 +39,16 @@ Here we keep an updated description of branches are used for different teleopera
 
 * unicycle-footstep-planner: [`origin master` branch](https://github.com/robotology/unicycle-footstep-planner/tree/master)
 
-* human-dynamics-estimation: [`origin integration_based_teleoperation` branch](https://github.com/robotology/human-dynamics-estimation/tree/integration_based_teleoperation)
+* human-dynamics-estimation: [`origin add-secondary-calibration` branch](https://github.com/robotology/human-dynamics-estimation/tree/add-secondary-calibration)
 
-* wearables: [`origin ICub-device-impl` branch](https://github.com/robotology/wearables/tree/feature/ICub-device-impl)
+* wearables: [`origin master` branch](https://github.com/robotology/wearables)
+
+## 5. Yoga-Retargeting
+
+* walking-teleoperation: [`origin devel` branch](https://github.com/robotology/walking-teleoperation/tree/devel)
+
+* human-dynamics-estimation: [`origin add-secondary-calibration` branch](https://github.com/robotology/human-dynamics-estimation/tree/add-secondary-calibration)
+
+* wearables: [`origin master` branch](https://github.com/robotology/wearables)
+
+* whole-body-controllers [`YehsiFork feature/kinematicSwitch` branch](https://github.com/Yeshasvitvs/whole-body-controllers/tree/feature/kinematicSwitch)
