@@ -1,14 +1,13 @@
 You can perform teleoperation in 4 different modes:
 
-1. Joypad + Occulus
-2. Occulus + Virtualizer
-3. xsense + Occulus
-4. xsense + Occulus + Virtualizer
+1. Joypad + Oculus
+2. Oculus + Virtualizer
+3. xsense + Oculus
+4. xsense + Oculus + Virtualizer
 
 # Installation
 
-The step to install correctly all the necessary packages are described in [how install packages for teleoperation scenarios?
-](https://github.com/robotology/walking-teleoperation/wiki/how-install-packages-for-teleoperation-scenarios%3F).
+The step to install correctly all the necessary packages are described in [how install packages for teleoperation scenarios?](https://github.com/robotology/walking-teleoperation/wiki/how-install-packages-for-teleoperation-scenarios%3F).
 
 
 # Running
