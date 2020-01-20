@@ -141,6 +141,7 @@ If you are using Oculus Quest, at the begining when you connect the oculus heads
    7.  if you walk forward/backwards inside the virtualizer, the robot walks forward/backwards. If you rotate inside the virtualizer, the robot rotates the same way as the user.  
 
    8.  enjoy teleoperating the robot!
+
        **Notes:**
 
           i. be careful, when you are wearing the headset, do not move the Xsens headband.
@@ -172,4 +173,4 @@ If you are using Oculus Quest, at the begining when you connect the oculus heads
 
    3. Follow the procedures mentioned in the [`whole-body-controller`](https://github.com/robotology/whole-body-controllers) in order to retarget the robot. The only difference is that, you should run the model located in `controllers/retargeting-floating-base-balancing-torque-control/startModelWithStaticGui.m`.
 
-   4.  enjoy teleoperating the robot!
+   4.  Enjoy teleoperating the robot!
